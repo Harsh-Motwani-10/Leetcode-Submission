@@ -104,6 +104,7 @@ Leetcode daily solutions
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0002-add-two-numbers) |
+| [0007-reverse-integer](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0007-reverse-integer) |
 | [0013-roman-to-integer](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0013-roman-to-integer) |
 | [0070-climbing-stairs](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0070-climbing-stairs) |
 | [0204-count-primes](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0204-count-primes) |
