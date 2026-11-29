@@ -114,6 +114,7 @@ Leetcode daily solutions
 ## String
 |  |
 | ------- |
+| [0008-string-to-integer-atoi](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0008-string-to-integer-atoi) |
 | [0013-roman-to-integer](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0392-is-subsequence](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0392-is-subsequence) |
