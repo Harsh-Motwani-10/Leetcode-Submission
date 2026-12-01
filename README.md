@@ -13,6 +13,7 @@ Leetcode daily solutions
 | [0055-jump-game](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0056-merge-intervals) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0084-largest-rectangle-in-histogram) |
+| [0118-pascals-triangle](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0118-pascals-triangle) |
 | [0164-maximum-gap](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0164-maximum-gap) |
 | [0204-count-primes](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0204-count-primes) |
 | [0410-split-array-largest-sum](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0410-split-array-largest-sum) |
@@ -47,6 +48,7 @@ Leetcode daily solutions
 | [0045-jump-game-ii](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0070-climbing-stairs) |
+| [0118-pascals-triangle](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0118-pascals-triangle) |
 | [0392-is-subsequence](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0392-is-subsequence) |
 | [0410-split-array-largest-sum](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0410-split-array-largest-sum) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
