@@ -13,6 +13,7 @@ Leetcode daily solutions
 | [0054-spiral-matrix](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0056-merge-intervals) |
+| [0059-spiral-matrix-ii](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0059-spiral-matrix-ii) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0084-largest-rectangle-in-histogram) |
 | [0118-pascals-triangle](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0118-pascals-triangle) |
 | [0164-maximum-gap](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0164-maximum-gap) |
@@ -222,6 +223,7 @@ Leetcode daily solutions
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0054-spiral-matrix) |
+| [0059-spiral-matrix-ii](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0059-spiral-matrix-ii) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3360-stone-removal-game](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/3360-stone-removal-game) |
 ## Monotonic Stack
@@ -283,4 +285,5 @@ Leetcode daily solutions
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0054-spiral-matrix) |
+| [0059-spiral-matrix-ii](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0059-spiral-matrix-ii) |
 <!---LeetCode Topics End-->
