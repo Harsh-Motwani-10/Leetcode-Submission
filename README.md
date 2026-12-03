@@ -62,6 +62,7 @@ Leetcode daily solutions
 | [0011-container-with-most-water](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0011-container-with-most-water) |
 | [0045-jump-game-ii](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0055-jump-game) |
+| [0402-remove-k-digits](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0402-remove-k-digits) |
 | [0410-split-array-largest-sum](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0410-split-array-largest-sum) |
 ## Prefix Sum
 |  |
@@ -127,6 +128,7 @@ Leetcode daily solutions
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0392-is-subsequence](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0392-is-subsequence) |
+| [0402-remove-k-digits](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0402-remove-k-digits) |
 | [0459-repeated-substring-pattern](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0459-repeated-substring-pattern) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2243-calculate-digit-sum-of-a-string) |
 ## Quicksort
@@ -178,6 +180,7 @@ Leetcode daily solutions
 | [0084-largest-rectangle-in-histogram](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0084-largest-rectangle-in-histogram) |
 | [0143-reorder-list](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0234-palindrome-linked-list) |
+| [0402-remove-k-digits](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0402-remove-k-digits) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -230,6 +233,7 @@ Leetcode daily solutions
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0084-largest-rectangle-in-histogram) |
+| [0402-remove-k-digits](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0402-remove-k-digits) |
 ## Range Minimum/Maximum Query
 |  |
 | ------- |
