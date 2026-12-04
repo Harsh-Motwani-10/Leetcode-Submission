@@ -91,6 +91,7 @@ Leetcode daily solutions
 | [0922-sort-array-by-parity-ii](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0922-sort-array-by-parity-ii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sorting
 |  |
 | ------- |
@@ -136,6 +137,7 @@ Leetcode daily solutions
 | [0402-remove-k-digits](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0402-remove-k-digits) |
 | [0459-repeated-substring-pattern](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0459-repeated-substring-pattern) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/3884-first-matching-character-from-both-ends) |
 ## Quicksort
 |  |
 | ------- |
