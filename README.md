@@ -137,6 +137,7 @@ Leetcode daily solutions
 | [0402-remove-k-digits](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0402-remove-k-digits) |
 | [0459-repeated-substring-pattern](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0459-repeated-substring-pattern) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/3884-first-matching-character-from-both-ends) |
 ## Quicksort
 |  |
@@ -188,6 +189,7 @@ Leetcode daily solutions
 | [0143-reorder-list](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0234-palindrome-linked-list) |
 | [0402-remove-k-digits](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0402-remove-k-digits) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -237,6 +239,7 @@ Leetcode daily solutions
 | [0059-spiral-matrix-ii](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0059-spiral-matrix-ii) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3360-stone-removal-game](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/3360-stone-removal-game) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Monotonic Stack
 |  |
 | ------- |
