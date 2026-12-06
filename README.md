@@ -161,6 +161,7 @@ Leetcode daily solutions
 | [0061-rotate-list](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0061-rotate-list) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0086-partition-list](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0086-partition-list) |
+| [0092-reverse-linked-list-ii](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0092-reverse-linked-list-ii) |
 | [0138-copy-list-with-random-pointer](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0138-copy-list-with-random-pointer) |
 | [0141-linked-list-cycle](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0142-linked-list-cycle-ii) |
