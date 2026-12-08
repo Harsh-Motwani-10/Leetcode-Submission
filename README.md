@@ -58,6 +58,7 @@ Leetcode daily solutions
 | ------- |
 | [0045-jump-game-ii](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0055-jump-game) |
+| [0062-unique-paths](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0118-pascals-triangle) |
 | [0392-is-subsequence](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0392-is-subsequence) |
@@ -131,6 +132,7 @@ Leetcode daily solutions
 | [0007-reverse-integer](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0007-reverse-integer) |
 | [0013-roman-to-integer](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0048-rotate-image) |
+| [0062-unique-paths](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0070-climbing-stairs) |
 | [0202-happy-number](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0204-count-primes) |
@@ -332,4 +334,8 @@ Leetcode daily solutions
 |  |
 | ------- |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
