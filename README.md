@@ -30,6 +30,7 @@ Leetcode daily solutions
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1574-shortest-subarray-to-be-removed-to-make-array-sorted) |
 | [2256-minimum-average-difference](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2256-minimum-average-difference) |
+| [2301-match-substring-after-replacement](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2301-match-substring-after-replacement) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/3364-minimum-positive-sum-subarray) |
 | [3693-climbing-stairs-ii](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/3693-climbing-stairs-ii) |
@@ -48,6 +49,7 @@ Leetcode daily solutions
 | [0205-isomorphic-strings](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0205-isomorphic-strings) |
 | [0705-design-hashset](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0705-design-hashset) |
 | [1357-apply-discount-every-n-orders](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1357-apply-discount-every-n-orders) |
+| [2301-match-substring-after-replacement](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2301-match-substring-after-replacement) |
 ## Binary Search
 |  |
 | ------- |
@@ -156,6 +158,7 @@ Leetcode daily solutions
 | [0459-repeated-substring-pattern](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0459-repeated-substring-pattern) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2301-match-substring-after-replacement](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2301-match-substring-after-replacement) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/3884-first-matching-character-from-both-ends) |
 ## Quicksort
@@ -307,6 +310,7 @@ Leetcode daily solutions
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0459-repeated-substring-pattern](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0459-repeated-substring-pattern) |
+| [2301-match-substring-after-replacement](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2301-match-substring-after-replacement) |
 ## Z Algorithm
 |  |
 | ------- |
