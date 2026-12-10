@@ -81,6 +81,7 @@ Leetcode daily solutions
 | [0324-wiggle-sort-ii](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0324-wiggle-sort-ii) |
 | [0402-remove-k-digits](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0402-remove-k-digits) |
 | [0410-split-array-largest-sum](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0410-split-array-largest-sum) |
+| [0921-minimum-add-to-make-parentheses-valid](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Prefix Sum
 |  |
@@ -159,6 +160,7 @@ Leetcode daily solutions
 | [0392-is-subsequence](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0392-is-subsequence) |
 | [0402-remove-k-digits](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0402-remove-k-digits) |
 | [0459-repeated-substring-pattern](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0459-repeated-substring-pattern) |
+| [0921-minimum-add-to-make-parentheses-valid](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1021-remove-outermost-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -219,6 +221,7 @@ Leetcode daily solutions
 | [0143-reorder-list](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0234-palindrome-linked-list) |
 | [0402-remove-k-digits](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0402-remove-k-digits) |
+| [0921-minimum-add-to-make-parentheses-valid](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1021-remove-outermost-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1574-shortest-subarray-to-be-removed-to-make-array-sorted) |
@@ -360,5 +363,6 @@ Leetcode daily solutions
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0020-valid-parentheses) |
+| [0921-minimum-add-to-make-parentheses-valid](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1021-remove-outermost-parentheses) |
 <!---LeetCode Topics End-->
