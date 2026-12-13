@@ -177,6 +177,7 @@ Leetcode daily solutions
 | [1021-remove-outermost-parentheses](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1021-remove-outermost-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
+| [1844-replace-all-digits-with-characters](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1844-replace-all-digits-with-characters) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2301-match-substring-after-replacement) |
