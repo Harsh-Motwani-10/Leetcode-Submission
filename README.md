@@ -24,6 +24,7 @@ Leetcode daily solutions
 | [0303-range-sum-query-immutable](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0303-range-sum-query-immutable) |
 | [0324-wiggle-sort-ii](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0324-wiggle-sort-ii) |
 | [0410-split-array-largest-sum](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0410-split-array-largest-sum) |
+| [0560-subarray-sum-equals-k](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0560-subarray-sum-equals-k) |
 | [0705-design-hashset](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0705-design-hashset) |
 | [0724-find-pivot-index](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0724-find-pivot-index) |
 | [0922-sort-array-by-parity-ii](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0922-sort-array-by-parity-ii) |
@@ -53,6 +54,7 @@ Leetcode daily solutions
 | [0142-linked-list-cycle-ii](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0142-linked-list-cycle-ii) |
 | [0202-happy-number](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0205-isomorphic-strings) |
+| [0560-subarray-sum-equals-k](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0560-subarray-sum-equals-k) |
 | [0705-design-hashset](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0705-design-hashset) |
 | [1357-apply-discount-every-n-orders](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1357-apply-discount-every-n-orders) |
 | [2295-replace-elements-in-an-array](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2295-replace-elements-in-an-array) |
@@ -95,6 +97,7 @@ Leetcode daily solutions
 | [0238-product-of-array-except-self](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0238-product-of-array-except-self) |
 | [0303-range-sum-query-immutable](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0303-range-sum-query-immutable) |
 | [0410-split-array-largest-sum](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0410-split-array-largest-sum) |
+| [0560-subarray-sum-equals-k](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1480-running-sum-of-1d-array) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
