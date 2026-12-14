@@ -18,6 +18,7 @@ Leetcode daily solutions
 | [0059-spiral-matrix-ii](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0059-spiral-matrix-ii) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0084-largest-rectangle-in-histogram) |
 | [0118-pascals-triangle](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0118-pascals-triangle) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0164-maximum-gap](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0164-maximum-gap) |
 | [0204-count-primes](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0204-count-primes) |
 | [0238-product-of-array-except-self](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0238-product-of-array-except-self) |
@@ -162,6 +163,7 @@ Leetcode daily solutions
 | [0048-rotate-image](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0048-rotate-image) |
 | [0062-unique-paths](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0070-climbing-stairs) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0202-happy-number](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0204-count-primes) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -244,6 +246,7 @@ Leetcode daily solutions
 | [0020-valid-parentheses](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0020-valid-parentheses) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0084-largest-rectangle-in-histogram) |
 | [0143-reorder-list](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0143-reorder-list) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0234-palindrome-linked-list](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0234-palindrome-linked-list) |
 | [0402-remove-k-digits](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0402-remove-k-digits) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0921-minimum-add-to-make-parentheses-valid) |
