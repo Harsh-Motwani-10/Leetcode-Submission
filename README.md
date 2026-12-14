@@ -34,6 +34,7 @@ Leetcode daily solutions
 | [1480-running-sum-of-1d-array](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1480-running-sum-of-1d-array) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1574-shortest-subarray-to-be-removed-to-make-array-sorted) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2256-minimum-average-difference](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2301-match-substring-after-replacement) |
@@ -78,6 +79,7 @@ Leetcode daily solutions
 | [0410-split-array-largest-sum](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0410-split-array-largest-sum) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3693-climbing-stairs-ii](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/3693-climbing-stairs-ii) |
 ## Greedy
 |  |
@@ -366,6 +368,7 @@ Leetcode daily solutions
 | [0048-rotate-image](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0059-spiral-matrix-ii) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Quickselect
 |  |
 | ------- |
