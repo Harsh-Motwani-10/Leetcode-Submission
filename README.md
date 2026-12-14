@@ -21,6 +21,7 @@ Leetcode daily solutions
 | [0164-maximum-gap](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0164-maximum-gap) |
 | [0204-count-primes](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0204-count-primes) |
 | [0238-product-of-array-except-self](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0238-product-of-array-except-self) |
+| [0283-move-zeroes](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0283-move-zeroes) |
 | [0303-range-sum-query-immutable](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0303-range-sum-query-immutable) |
 | [0324-wiggle-sort-ii](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0324-wiggle-sort-ii) |
 | [0410-split-array-largest-sum](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0410-split-array-largest-sum) |
@@ -119,6 +120,7 @@ Leetcode daily solutions
 | [0148-sort-list](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0148-sort-list) |
 | [0202-happy-number](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0202-happy-number) |
 | [0234-palindrome-linked-list](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0234-palindrome-linked-list) |
+| [0283-move-zeroes](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0283-move-zeroes) |
 | [0392-is-subsequence](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0392-is-subsequence) |
 | [0876-middle-of-the-linked-list](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0876-middle-of-the-linked-list) |
 | [0922-sort-array-by-parity-ii](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0922-sort-array-by-parity-ii) |
