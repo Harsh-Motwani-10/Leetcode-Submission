@@ -12,6 +12,7 @@ Leetcode daily solutions
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0041-first-missing-positive](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0041-first-missing-positive) |
 | [0045-jump-game-ii](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0045-jump-game-ii) |
+| [0046-permutations](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0046-permutations) |
 | [0048-rotate-image](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0055-jump-game) |
@@ -240,6 +241,7 @@ Leetcode daily solutions
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0046-permutations](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0046-permutations) |
 ## Recursion
 |  |
 | ------- |
