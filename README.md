@@ -52,6 +52,7 @@ Leetcode daily solutions
 | [3693-climbing-stairs-ii](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/3693-climbing-stairs-ii) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
 ## Hash Table
 |  |
 | ------- |
@@ -140,6 +141,7 @@ Leetcode daily solutions
 | [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1574-shortest-subarray-to-be-removed-to-make-array-sorted) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/3884-first-matching-character-from-both-ends) |
+| [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
 | [3983-subsequence-after-one-replacement](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/3983-subsequence-after-one-replacement) |
 ## Sorting
 |  |
