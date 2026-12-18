@@ -30,6 +30,7 @@ Leetcode daily solutions
 | [0324-wiggle-sort-ii](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0324-wiggle-sort-ii) |
 | [0410-split-array-largest-sum](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0410-split-array-largest-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0560-subarray-sum-equals-k) |
+| [0566-reshape-the-matrix](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0566-reshape-the-matrix) |
 | [0705-design-hashset](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0705-design-hashset) |
 | [0724-find-pivot-index](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0724-find-pivot-index) |
 | [0922-sort-array-by-parity-ii](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0922-sort-array-by-parity-ii) |
@@ -319,6 +320,7 @@ Leetcode daily solutions
 | ------- |
 | [0054-spiral-matrix](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0059-spiral-matrix-ii) |
+| [0566-reshape-the-matrix](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0566-reshape-the-matrix) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2295-replace-elements-in-an-array) |
 | [2679-sum-in-a-matrix](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2679-sum-in-a-matrix) |
@@ -389,6 +391,7 @@ Leetcode daily solutions
 | [0048-rotate-image](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0059-spiral-matrix-ii) |
+| [0566-reshape-the-matrix](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0566-reshape-the-matrix) |
 | [1992-find-all-groups-of-farmland](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2679-sum-in-a-matrix](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2679-sum-in-a-matrix) |
