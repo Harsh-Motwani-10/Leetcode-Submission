@@ -5,11 +5,9 @@ class Solution {
         prefixStr[0] = "";
         for(int i=1; i<=n; i++){
             prefixStr[i] = prefixStr[i-1]+words[i-1]; 
+            if(prefixStr[i].equals(s)) return true;
         }
-        for(int i=0; i<=n; i++){
-            String str = prefixStr[i];
-            if(str.equals(s)) return true;
-        }
+        
         return false;
     }
 }
