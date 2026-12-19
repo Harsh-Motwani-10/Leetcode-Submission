@@ -23,6 +23,7 @@ Leetcode daily solutions
 | [0150-evaluate-reverse-polish-notation](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0164-maximum-gap](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0164-maximum-gap) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0169-majority-element](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0169-majority-element) |
 | [0204-count-primes](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0204-count-primes) |
 | [0238-product-of-array-except-self](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0283-move-zeroes) |
@@ -64,6 +65,7 @@ Leetcode daily solutions
 | [0138-copy-list-with-random-pointer](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0138-copy-list-with-random-pointer) |
 | [0141-linked-list-cycle](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0142-linked-list-cycle-ii) |
+| [0169-majority-element](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0242-valid-anagram) |
@@ -152,6 +154,7 @@ Leetcode daily solutions
 | [0147-insertion-sort-list](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0147-insertion-sort-list) |
 | [0148-sort-list](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0148-sort-list) |
 | [0164-maximum-gap](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0164-maximum-gap) |
+| [0169-majority-element](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0242-valid-anagram) |
 | [0324-wiggle-sort-ii](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0324-wiggle-sort-ii) |
 | [0922-sort-array-by-parity-ii](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0922-sort-array-by-parity-ii) |
@@ -287,6 +290,7 @@ Leetcode daily solutions
 | [0004-median-of-two-sorted-arrays](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0004-median-of-two-sorted-arrays) |
 | [0023-merge-k-sorted-lists](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0023-merge-k-sorted-lists) |
 | [0148-sort-list](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0148-sort-list) |
+| [0169-majority-element](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0169-majority-element) |
 | [0324-wiggle-sort-ii](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0324-wiggle-sort-ii) |
 ## Heap (Priority Queue)
 |  |
@@ -429,4 +433,12 @@ Leetcode daily solutions
 |  |
 | ------- |
 | [1992-find-all-groups-of-farmland](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1992-find-all-groups-of-farmland) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
