@@ -25,6 +25,7 @@ Leetcode daily solutions
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0169-majority-element) |
 | [0204-count-primes](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0204-count-primes) |
+| [0229-majority-element-ii](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0229-majority-element-ii) |
 | [0238-product-of-array-except-self](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0283-move-zeroes) |
 | [0303-range-sum-query-immutable](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0303-range-sum-query-immutable) |
@@ -68,6 +69,7 @@ Leetcode daily solutions
 | [0169-majority-element](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0205-isomorphic-strings) |
+| [0229-majority-element-ii](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0242-valid-anagram) |
 | [0560-subarray-sum-equals-k](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0560-subarray-sum-equals-k) |
 | [0705-design-hashset](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0705-design-hashset) |
@@ -155,6 +157,7 @@ Leetcode daily solutions
 | [0148-sort-list](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0148-sort-list) |
 | [0164-maximum-gap](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0164-maximum-gap) |
 | [0169-majority-element](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0242-valid-anagram) |
 | [0324-wiggle-sort-ii](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0324-wiggle-sort-ii) |
 | [0922-sort-array-by-parity-ii](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0922-sort-array-by-parity-ii) |
@@ -437,8 +440,10 @@ Leetcode daily solutions
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0229-majority-element-ii) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
