@@ -47,6 +47,7 @@ Leetcode daily solutions
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [2104-sum-of-subarray-ranges](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2301-match-substring-after-replacement) |
@@ -282,6 +283,7 @@ Leetcode daily solutions
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
 | [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1574-shortest-subarray-to-be-removed-to-make-array-sorted) |
+| [2104-sum-of-subarray-ranges](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2104-sum-of-subarray-ranges) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -348,6 +350,7 @@ Leetcode daily solutions
 | [0084-largest-rectangle-in-histogram](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0084-largest-rectangle-in-histogram) |
 | [0402-remove-k-digits](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0402-remove-k-digits) |
 | [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1574-shortest-subarray-to-be-removed-to-make-array-sorted) |
+| [2104-sum-of-subarray-ranges](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2104-sum-of-subarray-ranges) |
 ## Range Minimum/Maximum Query
 |  |
 | ------- |
