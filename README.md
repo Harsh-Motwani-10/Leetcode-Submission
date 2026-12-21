@@ -51,6 +51,7 @@ Leetcode daily solutions
 | [2256-minimum-average-difference](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2301-match-substring-after-replacement) |
+| [2540-minimum-common-value](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2540-minimum-common-value) |
 | [2679-sum-in-a-matrix](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2679-sum-in-a-matrix) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/3364-minimum-positive-sum-subarray) |
@@ -79,6 +80,7 @@ Leetcode daily solutions
 | [1357-apply-discount-every-n-orders](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1357-apply-discount-every-n-orders) |
 | [2295-replace-elements-in-an-array](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2301-match-substring-after-replacement) |
+| [2540-minimum-common-value](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2540-minimum-common-value) |
 ## Binary Search
 |  |
 | ------- |
@@ -87,6 +89,7 @@ Leetcode daily solutions
 | [0410-split-array-largest-sum](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0410-split-array-largest-sum) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1574-shortest-subarray-to-be-removed-to-make-array-sorted) |
+| [2540-minimum-common-value](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2540-minimum-common-value) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -149,6 +152,7 @@ Leetcode daily solutions
 | [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1574-shortest-subarray-to-be-removed-to-make-array-sorted) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
+| [2540-minimum-common-value](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2540-minimum-common-value) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/3884-first-matching-character-from-both-ends) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
 | [3983-subsequence-after-one-replacement](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/3983-subsequence-after-one-replacement) |
