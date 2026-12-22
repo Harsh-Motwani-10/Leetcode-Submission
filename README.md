@@ -81,6 +81,7 @@ Leetcode daily solutions
 | [2295-replace-elements-in-an-array](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2301-match-substring-after-replacement) |
 | [2540-minimum-common-value](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2540-minimum-common-value) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Binary Search
 |  |
 | ------- |
@@ -115,6 +116,7 @@ Leetcode daily solutions
 | [0410-split-array-largest-sum](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0410-split-array-largest-sum) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Prefix Sum
 |  |
@@ -171,6 +173,7 @@ Leetcode daily solutions
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2679-sum-in-a-matrix](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2679-sum-in-a-matrix) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Bucket Sort
 |  |
@@ -222,6 +225,7 @@ Leetcode daily solutions
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2301-match-substring-after-replacement) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/3983-subsequence-after-one-replacement) |
@@ -452,6 +456,7 @@ Leetcode daily solutions
 | ------- |
 | [0169-majority-element](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0229-majority-element-ii) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
