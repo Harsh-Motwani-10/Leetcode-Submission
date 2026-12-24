@@ -132,6 +132,7 @@ Leetcode daily solutions
 | [1480-running-sum-of-1d-array](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1480-running-sum-of-1d-array) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2256-minimum-average-difference](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2256-minimum-average-difference) |
+| [2485-find-the-pivot-integer](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2485-find-the-pivot-integer) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/3364-minimum-positive-sum-subarray) |
 ## Two Pointers
 |  |
@@ -206,6 +207,7 @@ Leetcode daily solutions
 | [0204-count-primes](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0204-count-primes) |
 | [0319-bulb-switcher](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0319-bulb-switcher) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [2485-find-the-pivot-integer](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2485-find-the-pivot-integer) |
 | [3360-stone-removal-game](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/3360-stone-removal-game) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
