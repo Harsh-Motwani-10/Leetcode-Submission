@@ -38,6 +38,7 @@ Leetcode daily solutions
 | [0724-find-pivot-index](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0724-find-pivot-index) |
 | [0766-toeplitz-matrix](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0766-toeplitz-matrix) |
 | [0922-sort-array-by-parity-ii](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0922-sort-array-by-parity-ii) |
+| [1089-duplicate-zeros](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1089-duplicate-zeros) |
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1275-find-winner-on-a-tic-tac-toe-game) |
 | [1357-apply-discount-every-n-orders](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1357-apply-discount-every-n-orders) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -155,6 +156,7 @@ Leetcode daily solutions
 | [0392-is-subsequence](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0392-is-subsequence) |
 | [0876-middle-of-the-linked-list](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0876-middle-of-the-linked-list) |
 | [0922-sort-array-by-parity-ii](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0922-sort-array-by-parity-ii) |
+| [1089-duplicate-zeros](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1089-duplicate-zeros) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1574-shortest-subarray-to-be-removed-to-make-array-sorted) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1961-check-if-string-is-a-prefix-of-array) |
