@@ -208,6 +208,7 @@ Leetcode daily solutions
 | [0202-happy-number](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0204-count-primes) |
 | [0319-bulb-switcher](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0672-bulb-switcher-ii) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2485-find-the-pivot-integer](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2485-find-the-pivot-integer) |
 | [3360-stone-removal-game](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/3360-stone-removal-game) |
@@ -442,6 +443,7 @@ Leetcode daily solutions
 |  |
 | ------- |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
+| [0672-bulb-switcher-ii](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0672-bulb-switcher-ii) |
 | [1992-find-all-groups-of-farmland](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1992-find-all-groups-of-farmland) |
 ## Doubly-Linked List
 |  |
@@ -460,6 +462,7 @@ Leetcode daily solutions
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0672-bulb-switcher-ii) |
 | [1992-find-all-groups-of-farmland](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1992-find-all-groups-of-farmland) |
 ## Counting
 |  |
@@ -480,4 +483,8 @@ Leetcode daily solutions
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0319-bulb-switcher) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
