@@ -31,6 +31,7 @@ Leetcode daily solutions
 | [0283-move-zeroes](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0283-move-zeroes) |
 | [0303-range-sum-query-immutable](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0303-range-sum-query-immutable) |
 | [0324-wiggle-sort-ii](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0324-wiggle-sort-ii) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0410-split-array-largest-sum](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0410-split-array-largest-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0560-subarray-sum-equals-k) |
 | [0566-reshape-the-matrix](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0566-reshape-the-matrix) |
@@ -77,6 +78,7 @@ Leetcode daily solutions
 | [0205-isomorphic-strings](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0205-isomorphic-strings) |
 | [0229-majority-element-ii](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0242-valid-anagram) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0560-subarray-sum-equals-k) |
 | [0705-design-hashset](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0705-design-hashset) |
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1275-find-winner-on-a-tic-tac-toe-game) |
@@ -91,6 +93,7 @@ Leetcode daily solutions
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0004-median-of-two-sorted-arrays) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0410-split-array-largest-sum](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0410-split-array-largest-sum) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1574-shortest-subarray-to-be-removed-to-make-array-sorted) |
@@ -153,6 +156,7 @@ Leetcode daily solutions
 | [0202-happy-number](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0202-happy-number) |
 | [0234-palindrome-linked-list](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0283-move-zeroes) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0392-is-subsequence](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0392-is-subsequence) |
 | [0876-middle-of-the-linked-list](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0876-middle-of-the-linked-list) |
 | [0922-sort-array-by-parity-ii](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0922-sort-array-by-parity-ii) |
@@ -176,6 +180,7 @@ Leetcode daily solutions
 | [0229-majority-element-ii](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0242-valid-anagram) |
 | [0324-wiggle-sort-ii](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0324-wiggle-sort-ii) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0922-sort-array-by-parity-ii](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0922-sort-array-by-parity-ii) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1385-find-the-distance-value-between-two-arrays) |
