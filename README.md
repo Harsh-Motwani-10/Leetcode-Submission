@@ -41,6 +41,7 @@ Leetcode daily solutions
 | [0766-toeplitz-matrix](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0766-toeplitz-matrix) |
 | [0922-sort-array-by-parity-ii](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0922-sort-array-by-parity-ii) |
 | [1089-duplicate-zeros](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1089-duplicate-zeros) |
+| [1207-unique-number-of-occurrences](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1207-unique-number-of-occurrences) |
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1275-find-winner-on-a-tic-tac-toe-game) |
 | [1357-apply-discount-every-n-orders](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1357-apply-discount-every-n-orders) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -84,6 +85,7 @@ Leetcode daily solutions
 | [0350-intersection-of-two-arrays-ii](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0560-subarray-sum-equals-k) |
 | [0705-design-hashset](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0705-design-hashset) |
+| [1207-unique-number-of-occurrences](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1207-unique-number-of-occurrences) |
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1275-find-winner-on-a-tic-tac-toe-game) |
 | [1357-apply-discount-every-n-orders](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1357-apply-discount-every-n-orders) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
