@@ -66,6 +66,7 @@ Leetcode daily solutions
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3842-toggle-light-bulbs](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/3842-toggle-light-bulbs) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
@@ -145,6 +146,7 @@ Leetcode daily solutions
 | [2256-minimum-average-difference](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2256-minimum-average-difference) |
 | [2485-find-the-pivot-integer](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2485-find-the-pivot-integer) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/3364-minimum-positive-sum-subarray) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Two Pointers
 |  |
 | ------- |
