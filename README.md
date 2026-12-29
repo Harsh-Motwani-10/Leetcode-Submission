@@ -34,6 +34,7 @@ Leetcode daily solutions
 | [0349-intersection-of-two-arrays](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0410-split-array-largest-sum](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0410-split-array-largest-sum) |
+| [0414-third-maximum-number](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0414-third-maximum-number) |
 | [0560-subarray-sum-equals-k](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0560-subarray-sum-equals-k) |
 | [0566-reshape-the-matrix](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0566-reshape-the-matrix) |
 | [0705-design-hashset](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0705-design-hashset) |
@@ -192,6 +193,7 @@ Leetcode daily solutions
 | [0324-wiggle-sort-ii](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0324-wiggle-sort-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0414-third-maximum-number](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0414-third-maximum-number) |
 | [0922-sort-array-by-parity-ii](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0922-sort-array-by-parity-ii) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1385-find-the-distance-value-between-two-arrays) |
