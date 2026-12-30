@@ -11,6 +11,7 @@ Leetcode daily solutions
 | [0011-container-with-most-water](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0041-first-missing-positive](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0041-first-missing-positive) |
+| [0042-trapping-rain-water](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0045-jump-game-ii) |
 | [0046-permutations](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0046-permutations) |
 | [0048-rotate-image](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0048-rotate-image) |
@@ -112,6 +113,7 @@ Leetcode daily solutions
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0062-unique-paths) |
@@ -158,6 +160,7 @@ Leetcode daily solutions
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0042-trapping-rain-water](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0061-rotate-list) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0086-partition-list](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0086-partition-list) |
@@ -318,6 +321,7 @@ Leetcode daily solutions
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0020-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0084-largest-rectangle-in-histogram) |
 | [0143-reorder-list](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0143-reorder-list) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0150-evaluate-reverse-polish-notation) |
@@ -394,6 +398,7 @@ Leetcode daily solutions
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0084-largest-rectangle-in-histogram) |
 | [0402-remove-k-digits](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0402-remove-k-digits) |
 | [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1574-shortest-subarray-to-be-removed-to-make-array-sorted) |
