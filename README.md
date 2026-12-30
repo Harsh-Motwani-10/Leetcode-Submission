@@ -117,6 +117,7 @@ Leetcode daily solutions
 | [0062-unique-paths](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0118-pascals-triangle) |
+| [0343-integer-break](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0343-integer-break) |
 | [0392-is-subsequence](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0392-is-subsequence) |
 | [0410-split-array-largest-sum](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0410-split-array-largest-sum) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -229,6 +230,7 @@ Leetcode daily solutions
 | [0202-happy-number](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0204-count-primes) |
 | [0319-bulb-switcher](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0319-bulb-switcher) |
+| [0343-integer-break](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0343-integer-break) |
 | [0672-bulb-switcher-ii](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0672-bulb-switcher-ii) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2485-find-the-pivot-integer](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2485-find-the-pivot-integer) |
