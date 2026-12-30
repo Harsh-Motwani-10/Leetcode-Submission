@@ -53,6 +53,7 @@ Leetcode daily solutions
 | [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1574-shortest-subarray-to-be-removed-to-make-array-sorted) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1992-find-all-groups-of-farmland) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2104-sum-of-subarray-ranges](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2256-minimum-average-difference) |
@@ -91,6 +92,7 @@ Leetcode daily solutions
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1275-find-winner-on-a-tic-tac-toe-game) |
 | [1357-apply-discount-every-n-orders](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1357-apply-discount-every-n-orders) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2295-replace-elements-in-an-array](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2301-match-substring-after-replacement) |
 | [2540-minimum-common-value](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2540-minimum-common-value) |
@@ -253,6 +255,7 @@ Leetcode daily solutions
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
 | [1844-replace-all-digits-with-characters](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2301-match-substring-after-replacement) |
@@ -493,6 +496,7 @@ Leetcode daily solutions
 | ------- |
 | [0169-majority-element](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0229-majority-element-ii) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
