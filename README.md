@@ -522,4 +522,8 @@ Leetcode daily solutions
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0672-bulb-switcher-ii) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
