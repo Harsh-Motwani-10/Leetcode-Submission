@@ -104,6 +104,7 @@ Leetcode daily solutions
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0004-median-of-two-sorted-arrays) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0278-first-bad-version](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0410-split-array-largest-sum](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0410-split-array-largest-sum) |
@@ -526,4 +527,8 @@ Leetcode daily solutions
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/1791-find-center-of-star-graph) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Harsh-Motwani-10/Leetcode-Submission/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
